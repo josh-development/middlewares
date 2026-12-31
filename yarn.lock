@@ -2875,6 +2875,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"eslint-config-prettier@npm:^10.3.0":
+  version: 10.3.0
+  resolution: "eslint-config-prettier@npm:10.3.0"
+  peerDependencies:
+    eslint: ">=7.0.0"
+  bin:
+    eslint-config-prettier: bin/cli.js
+  checksum: 10/6d24cbf17a0261aff7d97478cff57edee48afc4878985f4c0bb48a3d38eeae73604053c75c86b3dacc8ff7ff03ce0309b02d40c70b53c1a12a4ab9bf0e939f11
+  languageName: node
+  linkType: hard
+
 "eslint-config-prettier@npm:^9.1.0":
   version: 9.1.0
   resolution: "eslint-config-prettier@npm:9.1.0"
@@ -5367,7 +5378,7 @@ __metadata:
     colorette: "npm:^2.0.20"
     esbuild-plugin-version-injector: "npm:^1.2.1"
     eslint: "npm:^8.57.0"
-    eslint-config-prettier: "npm:^9.1.0"
+    eslint-config-prettier: "npm:^10.3.0"
     eslint-plugin-prettier: "npm:^5.1.3"
     lint-staged: "npm:^15.2.7"
     prettier: "npm:^3.3.2"
